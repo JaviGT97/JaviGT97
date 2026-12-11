@@ -1,253 +1,78 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=30&duration=3500&pause=800&color=6C6CF0&center=true&vCenter=true&width=500&lines=Javier+Garrido+Terr%C3%B3n;Desarrollador+Web;Siempre+aprendiendo" alt="Typing SVG" />
-  <br><br>
-  <a href="https://javigt97.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-6C6CF0?style=for-the-badge&logo=astro&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/javier-garrido-terron/">
-    <img src="https://img.shields.io/badge/Linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:garridoterronjavier@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://drive.google.com/file/d/1LN-WWstz2mYD9z4bwMqOF8J9z3-QODlF/view">
-    <img src="https://img.shields.io/badge/Curr%C3%ADculum-22c55e?style=for-the-badge&logo=googledrive&logoColor=white" />
-  </a>
-</div>
+# Javier Garrido Terrón
 
-<br>
+**Desarrollador Web | Java, PHP / Laravel, Vue.js**
 
----
+Estudiante de Desarrollo de Aplicaciones Web (DAW) y desarrollador freelance de webs para negocios locales. Construyo proyectos reales para aprender, aportar valor y crecer como desarrollador junior en Sevilla o en remoto.
 
-<br>
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=astro&logoColor=white)](https://javigt97.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/javier-garrido-terron/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:garridoterronjavier@gmail.com)
+[![Currículum](https://img.shields.io/badge/Curr%C3%ADculum-15803d?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1LN-WWstz2mYD9z4bwMqOF8J9z3-QODlF/view)
 
-<table>
-  <tr>
-    <td width="65%" valign="top">
-      <h3>👋 Sobre mí</h3>
-      <p>
-        Estudiante de <strong>Desarrollo de Aplicaciones Web</strong> en el I.E.S. San Sebastián.
-        Desde 2020 picando código, rompiendo cosas y aprendiendo de cada error.
-      </p>
-      <p>
-        🔭 Ahora mismo profundizando en <code>React</code>, <code>TypeScript</code> y <code>Docker</code><br>
-        🌱 Creyente del open source y del aprendizaje continuo<br>
-        ⚡ Mi primer &quot;hola mundo&quot; fue en Java y no compiló a la primera
-      </p>
-    </td>
-    <td width="35%" valign="top">
-      <div align="center">
-        <img src="https://img.shields.io/badge/A%C3%B1os%20programando-6-6C6CF0?style=for-the-badge&logo=codeium" /><br>
-        <img src="https://img.shields.io/badge/Proyectos%20p%C3%BAblicos-12-6C6CF0?style=for-the-badge&logo=github" /><br>
-        <img src="https://img.shields.io/github/followers/JaviGT97?style=for-the-badge&logo=github&color=6C6CF0" /><br>
-        <img src="https://img.shields.io/badge/Estudiando-DAW-22c55e?style=for-the-badge&logo=astro" />
-      </div>
-    </td>
-  </tr>
-</table>
+## Sobre mí
 
-<br>
+- 🎓 Estudio el Grado Superior de **Desarrollo de Aplicaciones Web** en el I.E.S. San Sebastián de Huelva, en modalidad semipresencial.
+- 🛠️ Desarrollo **ArteLocal**, mi Proyecto Intermodular: una tienda online para artesanos y comercio de proximidad.
+- 💼 Hago webs y servicios de alojamiento para negocios locales como freelance.
+- 🌱 Aprendo construyendo: cada proyecto me sirve para practicar arquitectura, buenas prácticas y despliegue.
+- 📍 Sevilla, España · Abierto a oportunidades junior y proyectos freelance.
 
----
+## Proyecto principal
 
-<br>
+### [ArteLocal](https://github.com/JaviGT97/artelocal)
 
-<div align="center">
-  <h3>⚡ Stack técnico</h3>
-  <br>
-  <table>
-    <tr>
-      <td align="center" width="100"><strong>Frontend</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="100"><strong>Backend</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-        <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" />
-        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="100"><strong>BBDD</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/MySQL-00000F?style=flat-square&logo=mysql&logoColor=white" />
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="100"><strong>Tools</strong></td>
-      <td>
-        <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-        <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" />
-        <img src="https://img.shields.io/badge/IntelliJ-000000?style=flat-square&logo=intellij-idea&logoColor=white" />
-        <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=android-studio&logoColor=white" />
-      </td>
-    </tr>
-  </table>
-</div>
+Tienda online para artesanos y comercio local, pensada para evolucionar hacia una plataforma SaaS con modelo freemium, comisión por venta y pagos con Stripe.
 
-<br>
+`Laravel` · `Vue 3` · `MySQL` · `Tailwind CSS` · `Stripe`
 
----
+**Estado:** en desarrollo activo como Proyecto Intermodular de DAW.
 
-<br>
+## Otros proyectos
 
-<div align="center">
-  <h3>🚀 Proyectos</h3>
-  <br>
-  <table>
-    <tr>
-      <td width="50%" valign="top">
-        <h4 align="center">📄 AnalizadorCV</h4>
-        <p align="center">
-          Analiza tu CV con puntuación ATS, detección de skills y matching con ofertas de empleo. Soporte para PDF.
-        </p>
-        <p align="center">
-          <code>JavaScript</code> <code>HTML</code> <code>CSS</code>
-        </p>
-        <p align="center">
-          <a href="https://github.com/JaviGT97/AnalizadorCV">📂 Repo</a> · <a href="https://javigt97.github.io/AnalizadorCV/">🚀 Demo</a>
-        </p>
-      </td>
-      <td width="50%" valign="top">
-        <h4 align="center">🖥️ Portfolio</h4>
-        <p align="center">
-          Portfolio profesional con Astro. Timeline interactivo, skills animadas y certificados con vista previa.
-        </p>
-        <p align="center">
-          <code>Astro</code> <code>JavaScript</code> <code>CSS</code>
-        </p>
-        <p align="center">
-          <a href="https://github.com/JaviGT97/portfolio">📂 Repo</a> · <a href="https://javigt97.github.io/portfolio/">🚀 Demo</a>
-        </p>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <h4 align="center">✂️ Tu Peluquero</h4>
-        <p align="center">
-          App de gestión de barberías con sistema de reservas y administración de servicios.
-        </p>
-        <p align="center">
-          <code>JavaScript</code>
-        </p>
-        <p align="center">
-          <a href="https://github.com/JaviGT97/Tu_Peluquero">📂 Repo</a>
-        </p>
-      </td>
-      <td width="50%" valign="top">
-        <h4 align="center">💳 Punto de Venta</h4>
-        <p align="center">
-          Sistema POS multiplataforma en Kotlin para gestión de comercios y ventas.
-        </p>
-        <p align="center">
-          <code>Kotlin</code>
-        </p>
-        <p align="center">
-          <a href="https://github.com/JaviGT97/Punto_Venta">📂 Repo</a>
-        </p>
-      </td>
-    </tr>
-  </table>
-  <p>
-    <a href="https://github.com/JaviGT97?tab=repositories">+ Ver todos los repositorios →</a>
-  </p>
-</div>
+| Proyecto | Descripción | Tecnologías |
+| --- | --- | --- |
+| [Portfolio](https://github.com/JaviGT97/portfolio) · [Demo](https://javigt97.github.io/portfolio/) | Portfolio profesional con proyectos, trayectoria y certificaciones. | Astro, JavaScript, CSS |
+| [AnalizadorCV](https://github.com/JaviGT97/AnalizadorCV) · [Demo](https://javigt97.github.io/AnalizadorCV/) | Análisis de currículums con puntuación ATS, detección de habilidades y comparación con ofertas. | JavaScript, HTML, CSS |
+| [WEB-BAR](https://github.com/JaviGT97/WEB-BAR) | Web creada para Bar La Peña, un negocio local de Carrión de los Céspedes. | HTML, CSS, JavaScript |
+| [Tu Peluquero](https://github.com/JaviGT97/Tu_Peluquero) | Aplicación de gestión para peluquerías y barberías, con reservas y servicios. | JavaScript, HTML, CSS |
 
-<br>
+[Ver todos mis repositorios →](https://github.com/JaviGT97?tab=repositories)
 
----
+## Stack técnico
 
-<br>
+**Backend**
 
-<div align="center">
-  <h3>📊 GitHub</h3>
-  <br>
-  <table>
-    <tr>
-      <td align="center">
-        <img src="https://img.shields.io/badge/Repos-12-6C6CF0?style=for-the-badge&logo=github" />
-      </td>
-      <td align="center">
-        <img src="https://img.shields.io/github/followers/JaviGT97?style=for-the-badge&logo=github&color=6C6CF0" />
-      </td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/Stars-0-6C6CF0?style=for-the-badge&logo=github" />
-      </td>
-    </tr>
-  </table>
-  <br>
-  <img src="https://ghchart.rshah.org/6C6CF0/JaviGT97" alt="GitHub Contribution Chart" width="95%" />
-</div>
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-<br>
+**Frontend**
 
----
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
 
-<br>
+**Datos y herramientas**
 
-<div align="center">
-  <h3>🏅 Certificaciones</h3>
-  <br>
-  <table>
-    <tr>
-      <td align="center">
-        <img src="https://img.shields.io/badge/HTML%20desde%20Cero-E34F26?style=for-the-badge&logo=html5&logoColor=white" /><br>
-        <sub>Midudev</sub>
-      </td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/CSS%20desde%20Cero-1572B6?style=for-the-badge&logo=css3&logoColor=white" /><br>
-        <sub>Midudev</sub>
-      </td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/IA%20Introducci%C3%B3n-6C6CF0?style=for-the-badge&logo=openai&logoColor=white" /><br>
-        <sub>Midudev</sub>
-      </td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/Django%20Pr%C3%A1ctico-092E20?style=for-the-badge&logo=django&logoColor=white" /><br>
-        <sub>Udemy</sub>
-      </td>
-    </tr>
-  </table>
-  <sub>Más detalle en <a href="https://javigt97.github.io/portfolio/#certificates">mi portfolio</a></sub>
-</div>
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-<br>
+## Formación
 
----
+- **Grado Superior en Desarrollo de Aplicaciones Web** — I.E.S. San Sebastián, Huelva *(en curso)*
+- **Técnico en Actividades Comerciales** — I.E.S. Marcelo Espínola, Sevilla
+- Certificaciones de HTML, CSS e introducción a la IA (Midudev) y Django práctico (Udemy). [Detalle en mi portfolio](https://javigt97.github.io/portfolio/#certificates)
 
-<br>
+## Contacto
 
-<div align="center">
-  <h3>🤝 Conecta</h3>
-  <br>
-  <a href="https://javigt97.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-6C6CF0?style=for-the-badge&logo=astro&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/javier-garrido-terron/">
-    <img src="https://img.shields.io/badge/Linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:garridoterronjavier@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <br><br>
-  <img src="https://komarev.com/ghpvc/?username=JaviGT97&style=flat-square&color=6C6CF0&label=VISITAS" />
-</div>
-
-<br>
-
----
-
-<div align="center">
-  <sub>✨ Diseñado con ❤️ por Javier Garrido Terrón</sub>
-</div>
+- 🌐 [javigt97.github.io/portfolio](https://javigt97.github.io/portfolio/)
+- 💼 [linkedin.com/in/javier-garrido-terron](https://www.linkedin.com/in/javier-garrido-terron/)
+- ✉️ [garridoterronjavier@gmail.com](mailto:garridoterronjavier@gmail.com)
